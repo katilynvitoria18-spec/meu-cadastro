@@ -1,0 +1,44 @@
+body {
+         font-family: Arial, sans-serif;
+         background-color: #f4f4f4;
+         margin: 0;
+         padding: 0;
+         display: flex;
+         justify-content: center;
+         align-items: center;  
+         min-height: 100vh;
+         
+        }
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+form { 
+    display: flex;
+    flex-direction: column;
+}
+
+label { 
+   bottom: 5px; 
+   font-weight: bold;
+}
+input {
+    margin-bottom: 25px;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+input:focus {
+    border-color: blueviolet;
+    outline: none;
+}
+
+.leader {
+    border-radius: 50%;
+    @keyframes
+    transform: rotate(360deg);
+}
